@@ -1,20 +1,20 @@
 - defaults:
-  - link:
-    relink: true
+    link:
+      relink: true
 
-  - clean: ['~']
+- clean: ['~']
 
-  - link:
+- link:
     ~/.tmux.conf: tmux.conf
     ~/.config/nvim: nvim
     ~/.config/alacritty: alacritty
-    
+    ~/.zshrc: zshrc   
 
-  - create:
+- create:
     - ~/downloads
     - ~/dev
     - ~/scripts
 
-    - shell:
-      - [git submodule update --init --recursive, Installing submodules]
+- shell:
+    - [git submodule update --init --recursive, Installing submodules]
 
